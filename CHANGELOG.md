@@ -1,3 +1,6 @@
+## Unreleased
+- Updated the bundled iOS AppoxeeInapp framework to version 6.0.13, including AppoxeeSDK 6.1.4.
+
 ## 0.1.3
 - Raised the minimum supported iOS version to 16.0 to match the bundled AppoxeeInapp framework. Aligned the example app, notification extension, and CocoaPods deployment targets.
 - Added an explicit UserNotifications import and framework dependency to fix notification delegate compilation with current Xcode versions.
